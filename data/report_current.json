@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-10",
-  "title": "AI 每日行业简报 · 2026-12-10",
-  "window": "2026-12-07 ~ 2026-12-10",
-  "item_count": 13,
+  "date": "2026-12-11",
+  "title": "AI 每日行业简报 · 2026-12-11",
+  "window": "2026-12-08 ~ 2026-12-11",
+  "item_count": 14,
   "core_conclusions": [
-    "智能体的「运行时」正在从会话搬到云端排程。Google 把 Gemini agent 向全球企业开放，同事型 agent minis 拥有独立的 Workspace 身份、跑在云端，可以安排周期任务后合上笔记本；Anthropic 把 Claude Code 的 prompt、仓库与连接器打包成定时任务，按 cron、GitHub 事件或 /fire 端点触发；Thinking Machines 则把「训练完到上线」压进同一个平台。三件事指向同一处变化：agent 的计量单位从「一次回答」变成「一件按时完成的事」，随之而来的问题是权限、审计和失败重试该挂在谁身上。",
-    "生成式媒体的竞争口径仍然是「可控与可交付」，而不是单图美观度。Midjourney V9 把 4K 上采样、全新编辑模型与 thinking mode 放在一起，卖的是「一次就对、少返工」；FLUX 3.1 Video 把多张图、视频片段与音频塞进一次请求并保住角色一致，卖的是「素材能复用」。与前一天 Nano Banana 3 的图层与可编辑 SVG 路线合看，头部厂商比的已不是生成质量本身，而是「改一次要多久、最后能交付成什么格式」。",
-    "合规成本同时被写进财报与工具预算。英伟达把出口罚款标为「合理可能且可能重大」，并把财务报告内部控制的重大缺陷写进 10-Q；司法部同日把芯片走私案起诉到个人；欧盟则给出跨厂商可比的操纵风险评测清单。另一端，Cloudflare 把一次全量安全审计压到 15 至 100 美元、两次运行一致率接近 90%。监管在抬高上限，工具在压低下限，中间的差额就是安全与合规预算实际可用的空间。"
+    "同一天里，英国上诉法院判「模型权重不算侵权复制品」，美国众议院则提出法案要求「下载权重的人先验明身份」。版权的入口在司法上被放松，分发的入口在立法上被收紧，开源生态的合规成本正从训练数据前移到分发环节——这决定了未来开源模型的成本结构不只看算力，还要看身份核验与记录留存。",
+    "能力平价之后，竞争指标换成「每任务成本 × 工程可用性」。微软 MAI Code 2.1 用约 0.52 美元一个任务追平 GPT-6.2 Astra 的 53 分，Ai2 用少约 70% 的训练算力把 72.6B MoE 训到与上一代 32B 持平，Gemini Transcribe 用 2.2% 的批处理词错率挤进生产管道。榜单分数不再是卖点，单位成本与可运维性才是。",
+    "「可被第三方计量的证据」成为新的竞争货币。Waymo 靠瑞士再保险的责任险理赔数据把安全主张变成 20.8 倍的乘数，AlphaFold Kinome 给每条预测配置信分与弃权档而不是硬猜，英国 AISI 要求开发者把安全声明写成可被证伪的形式。能力宣传正在被换成可核验的指标，这比任何单一模型发布都更能改变行业的说话方式。"
   ],
   "top3": [
     {
       "rank": 1,
-      "title": "英伟达补交 10-Q：风险因素从 3 项增至 11 项，出口罚款首次标注「可能重大」",
-      "summary": "12 月 9 日（美东周三）提交延迟的 2027 财年第三季度 10-Q。风险因素由上一季度的 3 项增至 11 项，多处措辞从「可能出问题」改为承认「已经存在的问题」。出口合规方面，公司称正在审查向某单一未具名客户交付特定受控产品的情形，认为相关罚款与处罚「合理可能」且「可能重大」，因审查尚处早期，无法估算金额；整份报告中出口一词出现 80 余次，对台销售被点名为尤其需要关注；11 月 19 日生效的新规要求向巴西、印尼、马来西亚、新加坡、泰国运送或经其流转的受控芯片申请 BIS 许可。中国业务方面，确认 11 月已停止向受限市场交付 H200，且不为后续产品申请出口许可，相关库存此前计提 4 亿美元减值，本季合规可出口的 H200 贡献 24 亿美元营收后归零。内控方面，认定财务报告内部控制存在重大缺陷（高层未按行为准则自报关系、相关信息未及时传达到披露委员会），内部控制「不可再依赖」，未重述历史财报，但警告未来可能需要重述。同日司法部就芯片走私起诉三人；公司另就 9 月宣布的 Hugging Face 收购提示监管审批风险。",
-      "why": "出口管制的成本第一次以「合理可能且可能重大」的措辞进入财报，而不是停留在政策讨论层面。对供应链上的每一环——代工、服务器集成、区域分销——意味着合规预算必须前置，而不是等罚单落地再补。",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      "title": "英国上诉法院驳回 Getty 上诉：模型权重本身不构成侵权复制品",
+      "why": "这是首次由上诉层级法院就「权重是否属于侵权复制品」作出实体判断，直接决定了「境外训练 + 模型进口」这条路径在英国是否可被追责。判词同时留了两扇门——若模型被证明存储了作品、或预装设备进口，结论可能不同——意味着权重合规的举证责任转向「模型里到底装了什么」。",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "summary": "12月10日，英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，维持一审认定：Stable Diffusion 导入英国的模型权重不属于侵权副本。依据是 1988 年版权法第 27 条第 3 款的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片、也不含其实质性部分。上诉争点本是「境外训练形成的模型进入英国能否按二次侵权追责」，英国唱片业协会曾以拟介入方身份支持 Getty。法院提示：若模型被证明存储了受版权作品、或预装于设备进口，结果可能不同。"
     },
     {
       "rank": 2,
-      "title": "Gemini agent 向全球企业开放：minis 有自己的 Workspace 身份，云端连续运行",
-      "summary": "12 月 9 日 Pichai 宣布，此前面向企业客户的 Gemini agent 向全球各种规模的企业开放。它以目标而非步骤工作，直接嵌进 Gmail、Sheets 等 Workspace 应用，并可在授权后跨 BigQuery、SaaS 与 AWS、Azure 等外部云取数。新增的 minis 是可自定义的同事型 agent，拥有自己的 Workspace 身份，跨团队承接重复性的协调工作，不需要写代码。关键差别在运行位置：agent 跑在云端而非浏览器标签页，用户可以下达多步任务或安排周期任务，合上笔记本，之后在另一台设备上取回结果。模型以 Gemini 4 Neon 为主，按任务动态路由 Gemini 4 Argon、4 Hydrogen 与 Flash 以节省 token；管理员可选择开通 Claude Opus 5.5 与 Sonnet 5.5，OpenAI 模型下周进入 preview。默认开启 Knowledge Catalog，并配有微 VM 沙箱、Agent Gateway、Model Armor 等治理机制。Business Standard 与 Business Plus 自助版自 12 月 9 日起滚动开放，Business Starter 仅提供 web 与移动端的独立 agent。",
-      "why": "企业 agent 的竞争点从「能力」变成「身份与边界」：minis 必须有自己的账号、权限与审计轨迹，才可能接管跨团队流程。Google 同时把竞品模型放进同一个安全边界，等于承认企业采购要的是「一个入口、多种模型」。",
-      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      "title": "美国众议院提出 TRACE Act：开源模型上传下载须做身份核验",
+      "why": "监管第一次把闸门放在「模型仓库」而不是「云」或「模型厂商」——义务落在 Hugging Face、GitHub 这类分发平台身上。罚款金额（平台 5 万、用户 1 万美元）对巨头不痛，但「留痕」这一义务会实质改变开源分发的摩擦系数，并把合规成本压给生态里最薄的一层。",
+      "url": "https://www.tao.media/trace-act-would-impose-identity-checks-on-covered-model-uploads-and-downloads/",
+      "summary": "12月9日，众议员 Gottheimer 与 Moolenaar 提出两党法案 TRACE Act，要求 Hugging Face、GitHub 等托管平台对上传或下载「受覆盖」模型、agent 与黑客工具者做身份核验与登记，由商务部制定并执行 KYC 规则。覆盖对象为「受关注国家」（中国、伊朗、朝鲜）相关模型，以及商务部另设规模或能力阈值的模型；不遵守的平台最高罚 5 万美元，违规用户最高罚 1 万美元，并附数据隐私条款。已交众议院能源与商业委员会；119 届国会 2027 年 1 月 3 日结束，未通过即失效。"
     },
     {
       "rank": 3,
-      "title": "Midjourney 发布 V9：输入即预览、4K 上采样与 thinking mode，全社区即刻切换",
-      "summary": "12 月 9 日发布并即时把整个社区切到 V9（可回退至 V8.2）。四项主要变化：一是实时图像预览，用户输入提示词的过程中就能在网页端看到画面，边描述边调整，减少反复生成；二是 4K 放大器替换原先的 2K 工具，长边可达 4096 像素，面向印刷与大屏；三是全新编辑模型，跨场景保留人脸与角色的能力更好；四是 thinking mode，处理更长、更复杂的提示词，会先检查物体错误、布局偏差、人体结构异常与文字错误再重新生成，该模式 10 月已在 alpha 站点测试。文字渲染升级到段落级文本与简单示意图，官方定位为「细腻、详尽、深思熟虑」。定价尚未公布，发布前的 office hours 曾暗示单图成本上升；同一天，Midjourney 还向往期未续费的用户发放 25 张免费额度用于试用 V9。",
-      "why": "与前一天 Nano Banana 3 的「可编辑交付物」路线形成互补对照：Midjourney 选择提高原料质量与迭代速度，把 thinking mode 当作质量守门，而不是编辑接口。两条路线会在同一批设计团队里被直接比较——要「改得动」，还是「一次就对」。",
-      "url": "https://news.qq.com/rain/a/20261210A04OGH00"
+      "title": "Google × Samsung 智能眼镜开售：395 美元起、41 克、无屏全语音",
+      "why": "这是 Android XR 的第一批零售产品，也是 Gemini 第一次以「全天佩戴」而非「打开应用」的形态进入日常。定价压在 Ray-Ban Meta 之下、又借 Warby Parker 的验光渠道解决了处方镜片这个真实门槛，意味着竞争从「谁的模型强」变成「谁能在眼镜店里被选中」。",
+      "url": "https://samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world",
+      "summary": "12月10日，Google 与三星合作的智能眼镜在美国、韩国开售：Warby Parker 三款 14 个版本 395 美元起，Gentle Monster 六款 16 个版本 449–489 美元，共 30 种设计。整机约 41 克，无显示屏，靠语音与触控交互，内置 Gemini，支持 70 多种语言实时翻译；1200 万像素摄像头、最高 3K/30fps 录制、单次续航最长 9 小时、充电盒可再充 7 次。需绑定美国或韩国 18 岁以上 Google 账号，部分功能（Audible、Calm、Uber、群消息摘要）限 Pixel 或 Galaxy；处方镜片另加 100–330 美元，实际到手多在 500–700 美元。"
     }
   ],
   "sections": [
@@ -38,69 +38,68 @@
       "color": "blue",
       "items": [
         {
-          "title": "Midjourney 发布 V9：输入即预览、4K 上采样与 thinking mode，全社区即刻切换",
-          "summary": "12 月 9 日发布并即时把整个社区切到 V9（可回退至 V8.2）。实时图像预览让用户在输入过程中就看到画面；4K 放大器替换 2K 工具，长边可达 4096 像素；全新编辑模型改善跨场景的人脸与角色保留；thinking mode 面向更长更复杂的提示词，会自检物体错误、布局偏差、人体结构与文字错误后重新生成，该模式 10 月已在 alpha 站点测试。文字渲染升级到段落级文本与简单示意图。定价尚未公布，发布前 office hours 曾暗示单图成本上升；同日向往期未续费用户发放 25 张免费额度体验 V9。",
-          "why": "「一次就对」与「改得动」是两条不同的产品哲学。Midjourney 押注前者：减少返工次数，比提供更多编辑控件更省设计师的时间。",
-          "url": "https://news.qq.com/rain/a/20261210A04OGH00",
-          "source": "腾讯新闻 / 凤凰科技、Midjourney 官方 X、AdGraam、neyro.pro",
-          "time": "2026-12-09",
+          "title": "Google × Samsung 智能眼镜开售：395 美元起、41 克、无屏全语音",
+          "summary": "美国与韩国 12 月 10 日开售，Warby Parker 395 美元起、Gentle Monster 449–489 美元，共 30 种设计；41 克、无屏、Gemini 内置、70 多种语言实时翻译。处方镜片另加 100–330 美元，实际到手 500–700 美元。",
+          "why": "第一批 Android XR 零售产品，把 Gemini 从「打开应用」变成「全天佩戴」，并用 Warby Parker 的验光渠道绕过了智能眼镜最大的落地门槛。",
+          "url": "https://samsungmobilepress.com/articles/samsung-intelligent-eyewear-december-release-smarter-way-see-world",
+          "source": "Samsung Newsroom",
+          "time": "12/10",
           "is_top": 3
         },
         {
-          "title": "Google AI Ultra 订阅可在 Amp、OpenCode 等第三方编码 Agent 里直接跑 Gemini 4",
-          "summary": "12 月 9 日起的试点：AI Ultra 订阅者可用自己的个人订阅，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode、Pi 中直接调用 Gemini 4 模型，并获得一笔独立的月度额度，不占用 Google Antigravity、Gemini 应用与 AI Studio 的既有用量。可选四个模型：Gemini 4 Neon（深推理与快速端到端）、4 Carbon（最强推理，面向长周期项目与复杂调试）、4 Hydrogen（速度与效率）、3.5 Flash-Lite（低延迟高吞吐）。连接只授予推理权限，不触及 Gmail、Drive、Google Chat、Gemini 应用对话、Cloud Billing 与 API key；额度用尽可接入自己的 Gemini API key，并领取 Ultra 订阅内含的 API credit。仅限个人 Gmail 账号与家庭计划管理员，Workspace、教育版与企业版不适用；试点持续到 2027 年 1 月 9 日，官方称这一个月的结果将决定是否延长与增加合作方。",
-          "why": "订阅从「一个客户端」变成「一份可携带的额度」，模型厂商开始按人认账，而不是按应用认账。对第三方 harness 是获客，对 Google 是把 Ultra 做成跨工具的身份凭证。",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "source": "Google 博客（Developer tools）",
-          "time": "2026-12-09"
+          "title": "微软 MAI Code 2.1：53 分追平 GPT-6.2 Astra，单任务成本约 1/10",
+          "summary": "Artificial Analysis 编程智能体指数测得 53 分、与 Codex 中的 GPT-6.2 Astra 同分，较 MAI Code 2 提升 14 分。按促销价测算约 0.52 美元/任务，而 Astra 为 5.12 美元；SWE-Atlas-QnA-AA 得 68%，但 Terminal-Bench 4.1 仅 54%（Astra 64%），每任务 208 步、37 分钟，明显更慢。目前无公开 API，Copilot 模型清单仍只有 MAI Code 2。",
+          "why": "在得分—成本曲线上占据帕累托前沿，说明微软的自研编码模型已能支撑 Copilot 的成本结构；但终端任务偏弱、尚无 API 意味着它先服务自家路由，而非对外竞争。",
+          "url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+          "source": "Microsoft AI（X）/ Artificial Analysis",
+          "time": "12/10"
         },
         {
-          "title": "Black Forest Labs 发布 FLUX 3.1 Video：一次请求混用图、片、音，角色跨镜头一致",
-          "summary": "12 月 8 日发布，官方称其为面向参考图生视频的高质量模型中最快的一个。可在一次请求里组合多张图片、视频片段与音频，直接生成带声音的视频；训练目标就是在新镜头下保住角色与商品的细节，包括从参考图或片段中取人脸。支持虚拟试穿（一件衣服的参考图生成动态效果）、角色或商品替换并保留原片动作与节奏、用 character sheet 生成跨镜头分镜、图生视频与视频编辑。速度方面，从两张参考图生成 5 秒 720p 视频耗时 28.1 秒，官方称比平均模型快 2.4 倍以上，并在 Design Arena 两个 reference-to-video 榜单登顶。通过 BFL API 上线，支持文生视频、图生视频、视频编辑与多参考生成。已知短板是超长视频、参考素材过多以及部分动作戏。",
-          "why": "视频模型开始按「一次请求能塞进多少种素材」竞争，而不是只看画质。这把剪辑里的前置工作——选角、置景、配乐——压缩进一次调用，改变了内容团队的分工顺序。",
-          "url": "https://bfl.ai/blog/flux-3-1-video",
-          "source": "Black Forest Labs 博客",
-          "time": "2026-12-08"
+          "title": "Gemini 发布 Transcribe Live 1 与 Transcribe 1：流式第一、批处理 8 小时",
+          "summary": "首个采用新命名的 Gemini Audio 模型。Live 1 覆盖 88 种语言、8kHz 电话音频，在 Voice Arena 流式词错率与实体准确率均列第一（6.1% / 72.7%），Artificial Analysis 流式词错率 2.6%；Transcribe 1 支持 93 种语言、最长 8 小时音频、词级时间戳与 15 分钟内 8 人分离，批处理词错率降至 2.2%，处理速度较上一代快约 30%。两者均支持最多 1000 个自定义术语，已在 AI Studio 与 Gemini API 可用。",
+          "why": "语音是智能体与企业工作流里最刚性的输入通道，词错率从 2.6% 压到 2.2%、并补上时间戳与人声分离，意味着可以直接替代专门做会议与客服转写的供应商。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "source": "Google Blog",
+          "time": "12/10"
         },
         {
-          "title": "Thinking Machines 推出 Tinker Serving 公测：训练完直接在同一个平台上线",
-          "summary": "12 月 9 日公测。Tinker 用户可以把自定义模型从训练直接发布为生产 API，不需要导出权重或自行管理部署，无需排队，沿用现有 API key。beta 支持 Inkling 2 Small、Inkling 2 Mini、GLM-5.3、GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017、Qwen3.8-27B、Qwen4-35B-A3B（后者前一天刚加入 Tinker 模型列表）。推理定价与常规 Tinker 采样一致，且不用用户 prompt 与输出做训练。跑在专用端点与预置容量上，生产推理按首 token 时延优化，并与突发的训练流量隔离；beta 期目标 99.9% 可用性。兼容 OpenAI 与 Anthropic 两套 API，另提供低层流式推理 SDK，暴露原始 token 与完整 logprobs。",
-          "why": "微调的门槛一直是「训完怎么上线」。serving 并入同一平台后，小团队自建专用模型的总成本从「训练加运维」降为「训练」，专用小模型的性价比门槛随之下移。",
-          "url": "https://thinkingmachines.ai/news/tinker-serving/",
-          "source": "Thinking Machines Lab 官方博客",
-          "time": "2026-12-09"
+          "title": "Claude Duet 结束研究预览：取消等待名单，向 Pro 以上全线开放",
+          "summary": "12月10日，Anthropic 的主动式 agent Claude Duet 结束研究预览，取消等待名单，面向 Pro、Max、Ultra、Team 开放，覆盖 iOS、Android、Mac 与网页，欧洲经济区、英国、瑞士暂不支持。正式版在四点上有变化：完成更多工作、打断更少、与其他 Claude 产品整合更深、展示更多执行过程；发送邮件或购买等重要操作会先询问，但已排定的任务不会每次确认。",
+          "why": "主动式 agent 从「申请试用」变成「订阅即得」，是 Anthropic 把 agent 能力直接塞进现有订阅层的一步；「已排定任务不重复确认」这一条，实际上定义了 agent 的默认授权边界。",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "source": "Claude 更新日志",
+          "time": "12/10"
         }
       ]
     },
     {
       "key": "apps",
       "name": "应用与商业化",
-      "color": "violet",
+      "color": "teal",
       "items": [
         {
-          "title": "Gemini agent 向全球企业开放：minis 独立身份、云端续跑、可挂竞品模型",
-          "summary": "12 月 9 日起向全球各种规模企业开放。agent 以目标而非步骤工作，嵌进 Gmail、Sheets 等 Workspace，并能在授权后跨 BigQuery、SaaS 与 AWS、Azure 取数。minis 是可自定义的同事型 agent，拥有自己的 Workspace 身份，承接跨团队的重复协调工作。agent 跑在云端，可安排周期任务、关掉笔记本后回来取结果。模型以 Gemini 4 Neon 为主并动态路由 Argon、Hydrogen 与 Flash；管理员可选开通 Claude Opus 5.5 与 Sonnet 5.5，OpenAI 模型下周进入 preview。默认开启 Knowledge Catalog，配微 VM 沙箱、Agent Gateway、Model Armor。Business Standard 与 Plus 自助版自 12 月 9 日滚动开放，Business Starter 仅 web 与移动端独立 agent。",
-          "why": "企业 agent 的采购标准正从「答得好不好」转向「身份、权限、审计是否齐备」。允许同一平台挂载三家前沿模型，也说明企业要的是统一入口，而不是统一模型。",
-          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-          "source": "Google 博客（The Keyword）、OpenTools、Android Authority、AI Chat Daily",
-          "time": "2026-12-09",
-          "is_top": 2
+          "title": "Epoch AI 推演：若增速延续，OpenAI 与 Anthropic 2027 年合计或达 5000 亿至 1 万亿美元",
+          "summary": "客座分析测算两家合计年化收入在 2026 年 9 月约 1200 亿美元（OpenAI 约 500 亿、Anthropic 约 700 亿），基准月增速约 10%，其间出现两次「解锁」式激增，分别对应编码与智能体场景；若这一斜率延续，2027 年合计收入落在 5000 亿至 1 万亿美元区间。",
+          "why": "这是把「AI 收入曲线」当成可外推对象的一次公开建模，价值不在终点数字，而在把增长拆成「编码」与「智能体」两个可观测的驱动项——若这两项失速，整条曲线都会改写。",
+          "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth",
+          "source": "Epoch AI",
+          "time": "12/10"
         },
         {
-          "title": "Claude 表格编辑能力升级：公式留在单元格里、改动可逐条撤销",
-          "summary": "12 月 9 日至 10 日的更新报道称，Claude 的表格编辑已扩至 250 余个函数。产品形态是 Claude 直接在单元格里改：公式保留在单元格中，可以逐格核查每个数字的来源；每次改动以轮廓高亮，可单独撤销；右键单元格可看修改历史；支持导入 Excel、CSV、Google Sheets 并导出 .xlsx 与 CSV。官方帮助页目前列出的上限是单表可容纳 50 万以上已填单元格，支持跨表公式、格式与条件格式、下拉框、复选框与图表。仍不支持宏、VBA、Power Query、DAX、打印版式、多选下拉与 PDF 导出；不能从连接的应用拉实时数据，也不能被文档、幻灯片或仪表盘当作数据源；移动端只读。面向 Pro、Max、Ultra、Team 与 Enterprise（Team 默认开启，Enterprise 需在组织设置中打开）。时间线：该产品于 2026 年 11 月 10 日首次 beta，当时官方列 144 个函数、10 万单元格，本期为能力提升。",
-          "why": "表格是 agent 最容易「看起来对、实际错」的场景。Anthropic 的选择是把可审计性做进交互——公式留存、逐格撤销、修改历史——而不是提高自动化程度。这决定了它能否被财务与审计岗位接受。",
-          "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
-          "source": "Claude 帮助中心、claude.com 发布文、业界实测",
-          "time": "2026-12-09"
+          "title": "Swiss Re 第三份独立研究：Waymo 220.7 百万英里，人身伤害责任索赔低 95.2%",
+          "summary": "覆盖 2019 年 1 月至 2026 年 3 月、亚特兰大/奥斯汀/洛杉矶/凤凰城/湾区五城的 220.7 百万全无人英里，以第三方车险责任理赔为口径：相比同邮编人类司机，人身伤害索赔少 95.2%（20.8 倍）、财产损失少 93.7%（15.9 倍）；对 2020 年后新车为 94.6% / 92.3%，对配 ADAS 车型为 94.3% / 91.9%。规模较 2024 年那份研究的 2530 万英里扩大 8 倍以上，优势反而扩大。",
+          "why": "自动驾驶最贵的不是硬件而是责任险，这份研究直接把「安全性」翻译成承保口径的乘数——这是 Waymo 扩张到更多城市时，保险与监管谈判桌上最硬的一张牌。",
+          "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+          "source": "Waymo / Swiss Re",
+          "time": "12/10"
         },
         {
-          "title": "Claude Code 推出云端定时任务：cron、GitHub 事件与 /fire 三种触发器可混用",
-          "summary": "云端定时任务（前称 routine）把一段 prompt、一个或多个仓库、一组连接器打包保存，在 Anthropic 托管的云基础设施上运行，或按组织配置路由到自托管环境，合上笔记本仍继续。每个任务可挂一个或多个触发器并自由组合：按小时、每日、工作日、每周或自定义 cron，或某个未来时间点只跑一次；API 触发，即向该任务自己的 /fire 端点发送带 bearer token 的 POST；GitHub 事件，如 PR 打开、关闭、指派、打标、同步，release 创建、发布、编辑、删除。只有 API 触发器或只有 GitHub 触发器的任务无需排程。Pro、Max、Ultra、Team、Enterprise 可用，在 claude.ai/code/routines 或 CLI 的 /schedule 管理；Team 与 Enterprise 所有者可在组织设置中为全体成员关闭。另有桌面定时任务与 /loop 两种在本机排程的形态。",
-          "why": "与 Gemini agent 的「跑在云端」同一方向：agent 的价值单位从「一次回答」变成「一件按时完成的事」。对团队而言，治理问题会随之前移——谁能创建定时任务、它能碰哪些仓库、失败后由谁接手。",
-          "url": "https://code.claude.com/docs/en/routines",
-          "source": "Claude Code 官方文档",
-          "time": "2026-12-09"
+          "title": "Black Forest Labs 收购苏黎世 mimic robotics，成立机器人部门",
+          "summary": "收购 2024 年由 ETH Zurich 研究者创办的机器人学习公司 mimic robotics，60 余人加入组建 Black Forest Labs Robotics，团队超过 175 人，苏黎世成为弗赖堡、旧金山之外的第三个中心。mimic 做 Video-Action Models 与灵巧手、可穿戴数据采集设备；双方此前合作的 FLUX-mimic 已在奥迪产线部署，FLUX-mimic-x 在 NVIDIA RoboLab 实时模型榜单位列第一。",
+          "why": "图像/视频模型公司开始向「具身」要第二增长曲线，而且选择的是自建全栈（模型 + 硬件 + 部署）而非只卖权重；对做世界模型的厂商来说，谁先拿到真实产线数据，谁就先拿到物理世界的分布。",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "source": "Black Forest Labs",
+          "time": "12/10"
         }
       ]
     },
@@ -110,84 +109,81 @@
       "color": "amber",
       "items": [
         {
-          "title": "英伟达补交 10-Q：11 项风险因素、出口罚款「可能重大」、内控重大缺陷",
-          "summary": "12 月 9 日提交延迟的 2027 财年第三季度 10-Q，风险因素从上一季度的 3 项增至 11 项，部分措辞由潜在风险转为承认现存问题。出口合规：正在审查向某单一未具名客户交付特定受控产品，认为相关罚款与处罚「合理可能」且「可能重大」，因审查处早期无法估算；出口在报告中出现 80 余次，对台销售被点名需重点关注；11 月 19 日生效的新规要求向巴西、印尼、马来西亚、新加坡、泰国运送或经其流转的受控芯片申请 BIS 许可。中国业务：确认 11 月停止向受限市场交付 H200，且不为后续产品申请出口许可，库存已计提 4 亿美元减值，本季合规可出口的 H200 贡献 24 亿美元营收后归零。内控：认定财务报告内部控制存在重大缺陷，原因是高层未按行为准则自报关系、信息未及时传达到披露委员会，内部控制「不可再依赖」；未重述历史财报，但警告未来可能需要重述。此外提示收购 Hugging Face 的交易可能受监管限制与反开源游说影响。",
-          "why": "出口管制的成本第一次以「可能重大」的措辞写进财报，而不是停留在政策讨论。这意味着供应链上每一环的合规预算要前置，也意味着「合规能力」开始成为估值变量。",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-          "source": "TechCrunch、SEC 12b-25 文件、腾讯新闻、Morningstar",
-          "time": "2026-12-09",
+          "title": "英国上诉法院驳回 Getty 上诉：模型权重本身不构成侵权复制品",
+          "summary": "12月10日，英格兰及威尔士上诉法院一致驳回 Getty Images 上诉，维持一审「Stable Diffusion 权重不属侵权副本」的认定：1988 年版权法第 27 条第 3 款的进口与分发条款一般只适用于实体物，模型既不含完整照片也不含实质性部分。法院同时提示，若模型被证明存储受版权作品、或预装设备进口，结论可能不同；美国北加州的同类诉讼仍未判决。",
+          "why": "上诉层级首次就「权重是否侵权复制品」给出实体判断，把「境外训练 + 模型进口」这条追责路径基本堵上；但判词留了两扇门，举证焦点从「训练用了什么」转向「模型里存了什么」。",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+          "source": "The Decoder",
+          "time": "12/10",
           "is_top": 1
         },
         {
-          "title": "美国首次就英伟达芯片走私提起刑事指控：涉约 25 亿美元服务器",
-          "summary": "12 月 8 日（周二）司法部起诉三人，指控其通过空壳公司与假服务器，将约 25 亿美元的 Supermicro 服务器（含 Nvidia B200 与 H200 GPU）未经许可转运至中国，供 Megaspeed 等买家使用；起诉书称其中一人「为 Megaspeed 工作」。被告包括 Supermicro 的联合创始人以及一名前台湾销售经理。解封的通信记录显示还有中间人参与并加快交付流程，但该人未被列为被告。这是美国首次就 Nvidia 芯片走私提起刑事指控。",
-          "why": "出口管制的执法从「罚企业」扩展到「诉个人」，分销与集成环节的个人风险敞口被重新定价，服务器厂商对客户与经销商的尽调方式也会随之改变。",
-          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-          "source": "Ars Technica、司法部起诉信息、Morningstar 转述",
-          "time": "2026-12-08"
+          "title": "美国众议院提出 TRACE Act：开源模型上传下载须做身份核验",
+          "summary": "12月9日，Gottheimer 与 Moolenaar 提出两党法案，要求 Hugging Face、GitHub 等托管平台对上传或下载受覆盖模型、agent 与黑客工具者做身份核验，由商务部制定 KYC 规则；覆盖「受关注国家」相关模型及商务部另设规模阈值的模型，平台最高罚 5 万美元、用户最高 1 万美元。已交众议院能源与商业委员会。",
+          "why": "义务落在模型仓库而非云或模型厂商，是监管第一次直接掐住开源分发的咽喉；但法案文本尚未公开、且随 119 届国会到期失效，短期更像模板而非定局。",
+          "url": "https://www.tao.media/trace-act-would-impose-identity-checks-on-covered-model-uploads-and-downloads/",
+          "source": "Intelligence / Semafor",
+          "time": "12/09",
+          "is_top": 2
         },
         {
-          "title": "欧盟发布 AI 操纵风险评测报告：10 类场景、3 个主流模型、公开方法局限",
-          "summary": "12 月 9 日欧盟委员会发布《Evaluating AI Models for Harmful Manipulation》，属「AI 安全技术援助」招标第 4 批（有害操纵），由 CeSIA、Transluce、FAR.AI、Prolific、Equistamp 与 Apart Research 联合完成。报告提出 10 类操纵场景，逐一梳理适用的既有基准，并为空白处补做新评测，最终形成一套可用于评估给定模型操纵风险的评测集合，并对 GPT-6 Luna、Claude Sonnet 5.5、Gemini 3.8 Flash 三个模型给出结果。报告明确列出方法局限：需要更长的对话、更广的语种覆盖、在消费级应用实际的设置与工具下测试，以及用用户研究校验自动评分；同时指出还需研究模型行为对用户的长期影响。评测结果已提交 EvalEval 联盟的 Evaluation Cards，便于在可比条件下横向审视。",
-          "why": "监管方第一次给出「跨厂商可比」的操纵风险评测清单，并主动公开它测不准的地方。比排名更重要的是，它定义了后续合规必须回答的问题集。",
-          "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
-          "source": "欧盟委员会数字战略官网、Transluce",
-          "time": "2026-12-09"
+          "title": "英伟达改用「保留系统所有权」的端到端合规模式，黄仁勋 10 天内第三次赴国会",
+          "summary": "12月10日众议院情报委员会闭门听证上，黄仁勋在事先准备的开场证词中说明：对区域云服务商不再只卖部件，而是交付完整一体化系统并在全生命周期保留所有权，要求披露全部最终用户、必要时由云商取得商务部许可、定期实地检查，非美 neocloud 须使用 Fleet Intelligence 监控，新规先适用于最新 Vera Rubin。知情人士称超大规模云厂商不受影响；Gartner 估涉及 50 至 70 亿美元营收（该季营收 1158 亿美元）。",
+          "why": "这是把「出口管制」翻译成商业模式改造——用所有权替代销售，等于把合规成本从政府审查前移到厂商的资产负债表；两党议员称仍有大量问题未答，1 月还将再传唤。",
+          "url": "https://www.kpbs.org/news/science-technology/2026/12/10/jensen-huang-tells-lawmakers-nvidia-will-overhaul-chip-sales-outside-the-u-s",
+          "source": "NPR / KPBS",
+          "time": "12/10"
+        },
+        {
+          "title": "英国 AISI 发布首批三份前沿 AI 技术最佳实践草案",
+          "summary": "12月10日，英国 AI 安全研究所发布三份自愿性技术最佳实践讨论稿：高风险内部部署的监测、AI 研发自动化的透明度、高风险活动（大规模训练或新内部部署）的风险文档与独立复核；要求开发者提出「可被证伪的主张」、以证据支撑并接受独立验证。Anthropic、Google DeepMind、Meta、OpenAI、METR 与 Guidelight 提供过输入但不代表背书；文件不产生法律义务，也不构成安全认证。",
+          "why": "它试图把「人类保持控制」这类口号变成可审计的技术条目，且刻意赶在下周迈阿密 G20 与英国明年担任主席国之前发布；真正的看点是四条实验室会不会把这三份草案写进自己的发布流程。",
+          "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+          "source": "UK AI Security Institute / GOV.UK",
+          "time": "12/10"
         }
       ]
     },
     {
       "key": "research",
       "name": "研究与基础设施",
-      "color": "teal",
+      "color": "violet",
       "items": [
         {
-          "title": "Cloudflare 开源新版安全审计 skill：10 个真实漏洞盲测找到 7 个，两次运行一致率近 90%",
-          "summary": "12 月 9 日开源。核心变化是把审计编排从提示词搬进代码：脚本负责规划、切分、合并与报告，模型只负责审查与核对，因此不需要专用安全模型，跑在现有的前沿模型上即可。成本方面，完整审计一个典型服务约 15 至 100 美元；内部盲测 10 个自家已修复的真实漏洞（来自漏洞赏金、渗透测试与内部安全团队），一次运行找到 7 个、并找到第 8 个的关键部分，漏掉 2 个——两个都在它没有读取的第三方库代码里；10 个仓库共花费 190 美元，约 19 美元一个仓库。稳定性上，同一份代码跑两次，两次在已找到的漏洞上一致率接近 90%，而所测开源工具中一致性最高者约 50%。知识来源有三处：自家数千条漏洞与事件记录、由两年公开披露与 CVE、HackerOne 报告归纳出的近 500 类攻击目录、以及随仓库发布的 451 个案例基准（覆盖 90 个公开安全公告与 90 个开源项目）。可运行在 OpenCode、Claude Code、Codex 与 oh-my-pi，支持按 diff 在 CI 中逐次评审。",
-          "why": "把「审计的确定性」当作工程指标（一致率 90% 对 50%）而非模型能力指标，这是安全类 agent 少见的评价方式。15 至 100 美元一次，也让全量审计从年度动作变成发布前的常规动作。",
-          "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-          "source": "Cloudflare 博客",
-          "time": "2026-12-09"
+          "title": "DeepMind 发布 AlphaFold Kinome：补上细胞信号网络里 95% 的空白接线",
+          "summary": "基于 AlphaFold 3 预测激酶如何给目标蛋白加磷酸标签。针对 372 个活跃人类丝/苏氨酸激酶评测，已知激酶平均进入前 12 名（湿实验肽段筛选为前 33 名），可把候选短名单压掉近三分之二；每条预测附交互相率与五档位点信任分，低信任档主动弃权而非硬猜。仅用人鼠数据训练，却在分化超 10 亿年的裂殖酵母上零样本超过肽段筛选（中位排名 4），并与 Paul Nurse 实验室的活细胞实验相互验证。与 EMBL-EBI 在 AlphaFold 数据库免费放出 6 个物种逾 1.5 亿条预测。",
+          "why": "这是 AlphaFold 从「静态结构」走向「动态网络」的一步，且罕见地自带弃权机制——对科研用户来说，知道模型什么时候不该信，比多猜对一条更有用。",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "source": "Google DeepMind",
+          "time": "12/10"
         },
         {
-          "title": "OpenAI 公布单次查询水电消耗：中位数 0.33 Wh、数据中心用水 0.002 mL",
-          "summary": "12 月 9 日发布，基于 2026 年 7 月的真实请求与处理这些请求的数据中心记录，官方称是首个同时统计数据中心用水与「发电用水」的行业研究。典型（中位）查询：用电 0.33 Wh，数据中心用水 0.002 mL，发电用水 0.91 mL（仅美国站点），排放 0.15 g CO2e；平均值分别为 2.9 Wh、0.97 mL、11 mL、1.5 g；90 分位为 2.7 Wh、1.0 mL、11 mL、1.5 g。均值显著高于中位数，原因是少量长任务（例如让 Codex 依据实验数据筛选候选药物）耗电极大。口径上，一次查询包含多步推理、联网搜索、图像与音频，以及冷却与备用设备；数据覆盖略超四分之一的推理容量；不含训练、API 流量、建楼与芯片制造；电网水与排放仅统计美国站点。3 月至 7 月，平均每次查询用电下降 27%、数据中心用水下降 49%，而平均查询使用的 token 反而更多；某近期旗舰模型仅预训练折算约 2.43 Wh 每查询，且随服务查询量上升而下降。",
-          "why": "争论多年的「一次提问等于几瓶水」第一次有了带方法与边界的官方数字。对采购方，它把模型选择变成可计算的能耗项；均值与中位数的巨大差距则说明，真正的账单由少数长任务决定。",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "source": "OpenAI 官方博客与技术报告",
-          "time": "2026-12-09"
+          "title": "OpenAI 发布 CryoAnalysisBench：GPT-6.2 Astra 不靠专用软件完成冷冻电镜分析",
+          "summary": "与 Ligo Biosciences 共建 100 项任务基准，覆盖密度图重建、原子模型搭建、局部分辨率提升与「原始影片到原子模型」全流程。Astra 未使用 RELION、Coot 等专用软件，自行写代码完成运动校正、颗粒挑选与分类、CTF 估计与精修：20S 蛋白酶体从 1173 部影片（1.7 TB）得到 2.2 Å 密度图，用时 3.5 小时，与专家分辨率相当。官方称其表现接近或匹配专家，暗示模型对原始实验数据具备内生推理能力。",
+          "why": "基准的意义不在分数，而在验证「通用模型自己写科学软件」这条路可行——若成立，结构生物学里最耗人的那几周工作，会先被压缩成几小时。",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "source": "OpenAI",
+          "time": "12/10"
         },
         {
-          "title": "MIT 用卫星量化数据中心空气污染：Colossus 2 平均排放 870 kg NOx/小时",
-          "summary": "12 月 9 日发表于 PNAS，首次用卫星观测量化单个数据中心的空气污染排放。研究对象是孟菲斯的 SpaceX Colossus 2——按功率容量计美国最大的数据中心之一，2026 年 1 月投运，主要靠拖车式燃气轮机临时供电。团队使用 NASA TEMPO 卫星 2025 年 8 月至 2026 年 8 月的逐小时 NOx 观测（分辨率约 4 平方公里），按风向把逐小时数据聚合为两周均值以提升对羽流的敏感性，并用 7 座有在线监测数据的美国电厂做校准。结果：投运前该区域无可测排放；投运后排放持续上升，全期平均约 870 kg NOx 每小时，2026 年 8 月峰值达 1250 kg 每小时，约为配备标准排放控制技术后预期值的 19 倍；截至 2026 年 7 月，69 台机组中只有 14 台安装了选择性催化还原（SCR）装置。研究者提到，美国未来数年可能出现高达 150 GW 的表后燃气轮机容量。",
-          "why": "数据中心的环境影响从用水与用电扩展到局地空气污染，并且可以被第三方卫星独立核验。这对选址、许可与社区沟通的影响，比年度 ESG 报告直接得多。",
-          "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-          "source": "MIT News、PNAS 论文",
-          "time": "2026-12-09"
+          "title": "Ai2 与 Google Cloud：72.6B MoE 用 3072 块 TPU v4、17.8 天训完 14T token",
+          "summary": "下一代 Olmo 为混合专家模型，总参数 72.6B、每 token 激活 4.1B，用单切片 3072 块 Cloud TPU v4 在 17.8 天内完成 14 万亿 token 预训练（422 小时中 96.3% 用于训练步，峰值 MFU 从 12% 升到约 30%）。初步评测与 Olmo 3 32B 持平或更好，训练算力少约 70%；架构上每层 8/256 路由专家加共享专家、每 8 层一次全注意力其余用 Kimi Delta Attention，并在预训练第 6 天修正了「用后文选专家」的泄漏问题。后训练仍在进行。",
+          "why": "它同时验证了两件事：Olmo 的训练配方可以从 PyTorch 平移到 MaxText/TPU，以及稀疏化能在算力受限时保住能力——对想自己训模型的机构，这是目前最完整的一份可复现说明书。",
+          "url": "https://allenai.org/blog/google-cloud-neurips",
+          "source": "Ai2",
+          "time": "12/10"
         }
       ]
     }
   ],
   "observations": [
-    "英伟达是否会被迫重述财报、罚款区间何时给出估算；Hugging Face 收购的监管审批进展，以及反开源游说对该交易的实际影响。",
-    "11 月 19 日生效的转口许可（巴西、印尼、马来西亚、新加坡、泰国）会不会重构区域分销路径，台系供应链的合规披露是否跟进。",
-    "企业侧「多模型平台」是否成为默认采购形态：OpenAI 模型下周进入 Gemini agent 的 preview 后，可按任务、按成本切换模型的做法会不会标准化；minis 的账号与权限模型值得与 Okta、Entra 的 agent 身份方案对照。",
-    "Midjourney V9 的定价：官方称未定，发布前暗示单图成本上升。若真如此，会和「订阅额度可携带」的 Gemini AI Ultra 试点形成直接对比——涨价与开放额度，哪种更能留住重度用户。",
-    "Claude 表格的边界：无宏、VBA、Power Query、DAX，不能拉实时数据，也不能被文档与仪表盘当作数据源。这决定了它在财务与审计场景里是「审阅层」还是能进「生产层」。",
-    "数据中心排放的第三方监测能否常态化：TEMPO 之后是否有更多卫星与更细分辨率；SCR 安装进度（69 台中的 14 台）是可跟踪的硬指标。",
-    "安全审计 agent 的漏报结构：Cloudflare 的两次漏报都在第三方库代码里，说明依赖代码审计仍需单独流程；一致率能否在更大样本上保持 90% 也待验证。"
+    "TRACE Act 的生死取决于两件尚未发生的事：法案文本公开后「受覆盖模型」的边界，以及商务部如何设定规模与能力阈值。119 届国会 2027 年 1 月 3 日结束，若 1 月未被重提、能源与商业委员会也未排期听证，这一版就等于压力测试而非立法。",
+    "Getty 案还有三条尾巴：Stability 的应诉通知虽未改变结果，但仍在争「模型是否属于法律意义上的物品」；美国北加州同类诉讼尚未判决；英国判词是否被上诉至最高法院，将决定这扇「权重不侵权」的门能开多久。",
+    "英伟达「保留系统所有权」的执行细节值得逐条盯：是否只覆盖 neocloud、Vera Rubin 是否真的只按新模式供货、实地检查的频率与费用由谁承担。12 月 17 日商务部长将赴参议院银行委员会作证，1 月还有新一轮传唤，政策与商业模式的边界会在那时更清楚。",
+    "智能眼镜的真实体验数据仍未出现：9 小时是厂商标称、充电盒可再充 7 次，尚无全天实测；处方镜片把价格推到 500–700 美元，且处方订单不可退、发货排到 1 月甚至 2027 年春；只有美韩两国、18 岁以上账号可激活，部分功能锁死 Pixel 或 Galaxy。隐私侧仍是老问题——拍摄指示灯与旁观者面部模糊能否被路人识别与信任。",
+    "MAI Code 2.1 目前只能看不能买：无公开 API、GitHub Copilot 模型清单仍只有 MAI Code 2、Foundry 未上线，「很快开放」没有日期；且 Terminal-Bench 4.1 落后 Astra 10 个百分点、每任务步数是其 4 倍。真正的观察点是它会不会被放进 Copilot 的默认路由，以及 2027 年 5 月 17 日促销价翻倍后成本优势还剩多少。",
+    "开源权重的算力经济学正在被重写：Olmo 用 3072 块 TPU v4 和 17.8 天把 72.6B MoE 训到与 32B 稠密模型持平，如果后训练结果站得住，这会成为「中等预算也能做出前沿级开源模型」的新基线，也会改变各家的算力采购叙事。",
+    "英国 AISI 的三份草案要放进 G20 语境看：下周迈阿密峰会、英国明年接任主席国并推「Manchester Compact」，草案若被写进共同标准，「可被证伪的安全主张」就会从自愿实践变成事实上的行业门槛。"
   ],
-  "notes": [
-    "数据供给：本期抓取 79 条候选（12-07 十三条、12-08 三十六条、12-09 二十六条、12-10 四条）。其中 Nano Banana 3、Muse Ember 1.1、World Labs Atlas、MiniMax Code、Claude Tag、WAG、微软 AI 安全白皮书、Anthropic Usage Policy、Stanford 基准封口条款、Claude 发现矮行星、AISI 网络靶场、OpenRouter Skills 等已在前三期收录，本期一律剔除，不重复计入。",
-    "英伟达：官方明确表示审查处早期、无法估算潜在损失，本文不引任何罚款估算值；Hugging Face 收购金额报道口径不一（约 119 亿美元与 129.3 亿美元两种说法），故不列具体数字。",
-    "英伟达：涉及高管的董事会独立调查、以及司法部案件中对个人的指控均未获司法结论，本文只记录公司合规与披露层面，不复述个人指控细节。",
-    "英伟达：10-Q 于美东 12 月 9 日提交，对应北京时间 12 月 10 日凌晨，本期按事件发生日标注为 12-09。",
-    "Claude 表格：250 余个函数为第三方发布帖口径，官方帮助页当前只写「50 万以上已填单元格」，未列函数数量；该产品 2026-11-10 首次 beta（当时官方列 144 个函数、10 万单元格），本期为能力升级而非首发。",
-    "Gemini agent：OpenAI 模型「下周进入 preview」为 Google 在发布中的表述，截稿时尚未上线；Claude Opus 5.5 与 Sonnet 5.5 为管理员可选开通项，非默认开启。",
-    "Midjourney V9：定价官方未公布，发布前 office hours 的「单图成本上升」属预告口径；「全社区切换」与「可回退 V8.2」来自第三方汇总，未见官方逐条说明。",
-    "FLUX 3.1 Video：榜首为 BFL 引用 Design Arena（2026-12-09）两个 reference-to-video 榜单；28.1 秒生成 5 秒 720p 为官方测试条件，未注明硬件与并发。",
-    "能耗与排放：OpenAI 报告覆盖略超四分之一推理容量，为单月快照，不含训练与 API 流量；MIT 研究为单站点，方法依赖 7 座电厂在线监测校准，19 倍是与「配备标准排放控制」的对照推算值。",
-    "欧盟报告为 10 类场景、3 个模型，联盟自陈存在对话长度、语种覆盖、消费级设置与自动评分未对齐用户研究等局限，不宜直接当作模型排名使用。",
-    "未收录：Meta Muse 进欧盟、Suno 与 YouTube 停付等旧事件本期无实质新增进展；面壁 MiniCPM5-15B-A2.5B 超窗（12-02 获 CMO 2026 金牌认定、12-04 开源），仅 12-09 被中文账号再次推送，故不纳入。"
-  ]
+  "notes": "本期窗口 2026-12-08 ~ 2026-12-11（北京时间）。抓取时点为 12 月 11 日 10:18，aihot 精选尚未出现 12-11 条目，故本期以 12-10 的事件为主，另含 12-09 的两条（TRACE Act、Anthropic 相关除外未收）。数据来自 aihot 精选 + 官方公告 / 权威媒体交叉验证，共 14 条（公司 4 / 应用 3 / 政策 4 / 研究 3），TOP3 三条已在正文去重，正文实际展示 11 条。\n\n不确定性说明：① TRACE Act 的法案文本在检索时未公开，罚款额度（平台 5 万美元、用户 1 万美元）与「受关注国家 + 规模阈值」的覆盖范围均来自 Semafor 报道与二手梳理；原始聚合帖称「两项法案」，实际为一项法案（TRACE Act）加一份 SAFE AI Act 讨论稿，后者发布日有 12 月 2 日与 12 月 10 日两种说法，故未单列。同时需澄清：TRACE Act 并非要求「所有开源权重模型」一律登记，边界由商务部定义。② Getty 案判词原文未直接获取，以 The Decoder 报道与新浪财经快讯为准；一审为 [2025] EWHC 2863 (Ch)，Getty 在庭审阶段已撤回训练与输出侵权主张，商标层面仅个别早期版本被认定有限侵权。③ 英伟达部分事实来自黄仁勋「事先准备的开场证词」，并非公司正式公开声明；50 至 70 亿美元营收影响为 Gartner 估算；本期不点名任何涉及调查的个人，只记录公司与合规层面。④ 智能眼镜的 41 克、9 小时续航、30 种设计为厂商标称，价格不含处方镜片。⑤ MAI Code 2.1 的 53 分与 0.52 美元/任务来自 Artificial Analysis 第三方评测，微软未发布 model card，模型尚无公开 API。⑥ Epoch AI 的 5000 亿至 1 万亿美元为客座模型推演，非公司指引。⑦ AISI 三份文件为自愿性讨论稿，不产生法律义务；Anthropic、Google DeepMind、Meta、OpenAI、METR、Guidelight 提供输入不代表背书。\n\n未纳入本期：CMU Safety Nudges（45 人两周实测，样本偏小）、Perplexity Project 多 Teammates、Google Search Live 屏幕视觉响应、Zed 开源 GPUI、Apollo Scheming Assessments、Skild FlowDPG、Palisade 自我复制论文更正、Anthropic 风险报告更新与 AI 能力加速情景推演，因条目上限与相对重要性暂时割舍，可在后续期次回补。四个板块本期均有高置信新增动态，无「近 3 天未检索到高置信新增动态」的板块。"
 }
